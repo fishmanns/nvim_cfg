@@ -1,6 +1,8 @@
+local map = vim.keymap.set
+
 -- vim 快捷键
-vim.cmd("inoremap jj <Esc>")
-vim.cmd("inoremap <C-h> <Left>")
-vim.cmd("inoremap <C-j> <Down>")
-vim.cmd("inoremap <C-k> <Up>")
-vim.cmd("inoremap <C-l> <Right>")
+map('i', 'jj', '<Esc>')
+map('i', '<C-h>', '<Left>')
+map('i', '<C-j>', '<Down>')
+map('i', '<C-k>', '<Up>')
+map('i', '<C-l>', '<Right>')

@@ -12,3 +12,6 @@ vim.cmd("set relativenumber")
 
 -- 语法显示
 vim.cmd("syntax on")
+
+-- 鼠标
+vim.cmd("set mouse=a")
