@@ -1,0 +1,14 @@
+-- 按 tab 插入空格而不是 tab 字符
+vim.cmd("set expandtab")
+vim.cmd("set tabstop=2")
+-- 插入模式下 tab 按 2 列处理
+vim.cmd("set softtabstop=2")
+-- >> 和 << 按 2 列处理
+vim.cmd("set shiftwidth=2")
+
+-- 行号
+vim.cmd("set number")
+vim.cmd("set relativenumber")
+
+-- 语法显示
+vim.cmd("syntax on")
