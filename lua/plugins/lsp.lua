@@ -19,7 +19,6 @@ return
           {
             ensure_installed = {
               "lua_ls",
-              "cmake",
               "clangd",
               "pyright",
               "yamlls",

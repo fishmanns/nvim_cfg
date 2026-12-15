@@ -3,6 +3,8 @@
         "vim"
     ],
     "diagnostics.disable": [
-        "undefined-global"
+        "undefined-global",
+        "unused-local",
+        "redundant-value"
     ]
 }
