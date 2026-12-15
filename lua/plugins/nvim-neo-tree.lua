@@ -8,6 +8,7 @@ return {
   },
   lazy = false, -- neo-tree will lazily load itself
   config = function()
-    vim.keymap.set('n', '<leader>n', ':Neotree filesystem toggle<CR>')
+    -- space+n 左方显示列表 
+    vim.keymap.set('n', '<leader>n', ':Neotree float toggle<CR>')
   end
 }

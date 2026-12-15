@@ -5,6 +5,7 @@
     "diagnostics.disable": [
         "undefined-global",
         "unused-local",
-        "redundant-value"
+        "redundant-value",
+        "undefined-doc-name"
     ]
 }
