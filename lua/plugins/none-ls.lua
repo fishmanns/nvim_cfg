@@ -19,11 +19,13 @@ return {
 				-- lua
 				null_ls.builtins.formatting.stylua,
 				null_ls.builtins.completion.spell,
-				require("none-ls.diagnostics.eslint"), -- requires none-ls-extras.nvim
 
 				-- prettier
 				null_ls.builtins.formatting.prettier.with({ filetypes = { "markdown" } }),
 				null_ls.builtins.diagnostics.markdownlint,
+
+				-- 限制文本补全
+				null_ls.builtins.completion.spell.with({ filetypes = { "markdowns", "text" } }),
 			},
 		})
 

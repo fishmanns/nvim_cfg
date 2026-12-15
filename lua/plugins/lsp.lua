@@ -45,12 +45,20 @@ return {
 
 			-- 诊断显示：内容展开在代码下方
 			vim.diagnostic.config({
-				virtual_text = false, -- 关掉行尾，避免重复
-				virtual_lines = { current_line = true }, -- 只展开光标所在行
+				virtual_text = false,
+				virtual_lines = false, -- 用浮窗就关掉，避免重复
 				signs = true,
 				underline = true,
 				update_in_insert = false,
 				severity_sort = true,
+				float = {
+					border = "rounded", -- 圆角边框
+					source = true, -- 显示来源（pyright / ruff 等）
+					header = "", -- 去掉默认标题
+					prefix = "", -- 去掉前缀
+					focusable = false,
+					max_width = 80,
+				},
 			})
 		end,
 	},

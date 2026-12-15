@@ -15,3 +15,15 @@ vim.cmd("syntax on")
 
 -- 鼠标
 vim.cmd("set mouse=a")
+
+-- 高亮当前行号
+vim.opt.cursorline = true
+
+-- error 渲染
+vim.opt.updatetime = 250
+
+vim.api.nvim_create_autocmd("CursorHold", {
+	callback = function()
+		vim.diagnostic.open_float(nil, { focus = false, scope = "cursor" })
+	end,
+})

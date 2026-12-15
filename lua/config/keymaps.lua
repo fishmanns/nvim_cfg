@@ -22,3 +22,8 @@ end, { desc = "Open vertical terminal" })
 vim.keymap.set("n", "<leader>tt", function()
     vim.cmd("tabnew | terminal")
 end, { desc = "Open terminal tab" })
+
+-- 退出终端模式
+vim.keymap.set("t", "jj", [[<C-\><C-n>]], {
+  desc = "离开终端模式"
+})

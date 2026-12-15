@@ -6,8 +6,7 @@ return {
 	keys = {
 		{ "<leader>1", "<cmd>BufferLineCyclePrev<cr>", desc = "上一个 buffer" },
 		{ "<leader>2", "<cmd>BufferLineCycleNext<cr>", desc = "下一个 buffer" },
-		{ "<leader>bp", "<cmd>BufferLineTogglePin<cr>", desc = "固定 buffer" },
-		{ "<leader>bo", "<cmd>BufferLineCloseOthers<cr>", desc = "关闭其他" },
+		{ "<leader>4", "<cmd>BufferLineCloseOthers<cr>", desc = "关闭其他" },
 
 		{
 			"<leader>3",
