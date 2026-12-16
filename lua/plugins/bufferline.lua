@@ -19,7 +19,7 @@ return {
 					vim.cmd("bdelete")
 				end
 			end,
-			{ desc = "关闭当前" },
+			desc = "关闭当前",
 		},
 	},
 	opts = {

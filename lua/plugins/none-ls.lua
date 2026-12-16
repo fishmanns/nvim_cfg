@@ -25,7 +25,7 @@ return {
 				null_ls.builtins.diagnostics.markdownlint,
 
 				-- 限制文本补全
-				null_ls.builtins.completion.spell.with({ filetypes = { "markdowns", "text" } }),
+				null_ls.builtins.completion.spell.with({ filetypes = { "markdown", "text" } }),
 			},
 		})
 

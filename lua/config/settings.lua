@@ -22,8 +22,12 @@ vim.opt.cursorline = true
 -- error 渲染
 vim.opt.updatetime = 250
 
-vim.api.nvim_create_autocmd("CursorHold", {
-	callback = function()
-		vim.diagnostic.open_float(nil, { focus = false, scope = "cursor" })
-	end,
-})
+--vim.api.nvim_create_autocmd("CursorHold", {
+--	callback = function()
+--		vim.diagnostic.open_float(nil, { focus = false, scope = "cursor" })
+--	end,
+--})
+
+vim.keymap.set("n", "<leader>e", function()
+	vim.diagnostic.open_float(nil, { focus = true, focusable = true, scope = "cursor" })
+end, { desc = "查看诊断（再按一次进入）" })
